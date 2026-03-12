@@ -533,6 +533,67 @@ ul {
     color: white;
 }
 
+/* Base Experience Card Shared Styles */
+.experience-card {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Java Experience Card */
+.java-card {
+    background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+    border: 1px solid #bfdbfe;
+    margin-top: 2rem;
+}
+
+.java-card .exp-header {
+    border-bottom: 1px solid #dbeafe;
+}
+
+.java-card .exp-logo,
+.java-card .exp-details li i {
+    color: #2563eb;
+}
+
+.java-card .verified-btn {
+    border-color: #2563eb;
+    color: #1d4ed8;
+}
+
+.java-card .verified-btn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Data Analyst Experience Card */
+.data-card {
+    background: linear-gradient(135deg, #ffffff 0%, #faf5ff 100%);
+    border: 1px solid #e9d5ff;
+    margin-top: 2rem;
+}
+
+.data-card .exp-header {
+    border-bottom: 1px solid #f3e8ff;
+}
+
+.data-card .exp-logo,
+.data-card .exp-details li i {
+    color: #9333ea;
+}
+
+.data-card .verified-btn {
+    border-color: #9333ea;
+    color: #7e22ce;
+}
+
+.data-card .verified-btn:hover {
+    background-color: #9333ea;
+    color: white;
+}
+
 /* Leadership Section */
 .leadership-card {
     background: white;
